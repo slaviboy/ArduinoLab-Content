@@ -1,0 +1,198 @@
+{
+  "format": 1,
+  "board": "arduino-nano",
+  "layers": 2,
+  "outline": [[45.009, 0.0], [45.009, 17.78], [1.829, 17.78], [1.829, 0.0]],
+  "holes": [[3.099, 1.27, 1.651], [3.099, 16.51, 1.651], [43.739, 16.51, 1.651], [43.739, 1.27, 1.651]],
+  "footprints": {
+    "C0603-ROUND": {"body": "CHIP_CAPACITOR", "size": [1.6, 0.8, 0.8], "pads": [
+      {"name": "1", "at": [-0.889, 0.0], "size": [0.898, 1.1], "round": true},
+      {"name": "2", "at": [0.889, 0.0], "size": [0.898, 1.1], "round": true}
+    ]},
+    "TAN-A": {"body": "TANTALUM", "size": [3.2, 1.6, 1.6], "pads": [
+      {"name": "1", "at": [-1.397, 0.0], "size": [1.118, 1.778]},
+      {"name": "2", "at": [1.397, 0.0], "size": [1.118, 1.778]}
+    ]},
+    "DO220AAL": {"body": "DIODE", "size": [3.2, 2.2, 1.05], "pads": [
+      {"name": "P$1", "at": [-1.175, 0.0], "size": [2.667, 2.54]},
+      {"name": "P$2", "at": [1.175, 0.0], "size": [0.762, 1.27]}
+    ]},
+    "0603-1608X90N": {"body": "FUSE", "size": [1.6, 0.8, 0.8], "pads": [
+      {"name": "1", "at": [-0.8, 0.0], "size": [0.95, 1.0]},
+      {"name": "2", "at": [0.8, 0.0], "size": [0.95, 1.0]}
+    ]},
+    "SSOP28": {"body": "SHRINK_SO", "size": [10.2, 5.3, 1.75], "pads": [
+      {"name": "1", "at": [-4.225, 3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "2", "at": [-3.575, 3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "3", "at": [-2.925, 3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "4", "at": [-2.275, 3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "5", "at": [-1.625, 3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "6", "at": [-0.975, 3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "7", "at": [-0.325, 3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "8", "at": [0.325, 3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "9", "at": [0.975, 3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "10", "at": [1.625, 3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "11", "at": [2.275, 3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "12", "at": [2.925, 3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "13", "at": [3.575, 3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "14", "at": [4.225, 3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "15", "at": [4.225, -3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "16", "at": [3.575, -3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "17", "at": [2.925, -3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "18", "at": [2.275, -3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "19", "at": [1.625, -3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "20", "at": [0.975, -3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "21", "at": [0.325, -3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "22", "at": [-0.325, -3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "23", "at": [-0.975, -3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "24", "at": [-1.625, -3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "25", "at": [-2.275, -3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "26", "at": [-2.925, -3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "27", "at": [-3.575, -3.556], "size": [0.381, 2.032], "round": true},
+      {"name": "28", "at": [-4.225, -3.556], "size": [0.381, 2.032], "round": true}
+    ]},
+    "LINEAR_SOT223": {"body": "SOT223", "size": [6.5, 3.5, 1.6], "pads": [
+      {"name": "1", "at": [-2.311, 3.099], "size": [1.219, 2.235]},
+      {"name": "2", "at": [0.0, 3.099], "size": [1.219, 2.235]},
+      {"name": "3", "at": [2.311, 3.099], "size": [1.219, 2.235]},
+      {"name": "4", "at": [0.0, -3.099], "size": [3.6, 2.2]}
+    ]},
+    "VQFN32": {"body": "QUAD_LEADLESS", "size": [5.0, 5.0, 0.9], "turn": 90, "pads": [
+      {"name": "1", "at": [-2.45, -1.75], "size": [0.7, 0.28], "round": true},
+      {"name": "2", "at": [-2.45, -1.25], "size": [0.7, 0.28], "round": true},
+      {"name": "3", "at": [-2.45, -0.75], "size": [0.7, 0.28], "round": true},
+      {"name": "4", "at": [-2.45, -0.25], "size": [0.7, 0.28], "round": true},
+      {"name": "5", "at": [-2.45, 0.25], "size": [0.7, 0.28], "round": true},
+      {"name": "6", "at": [-2.45, 0.75], "size": [0.7, 0.28], "round": true},
+      {"name": "7", "at": [-2.45, 1.25], "size": [0.7, 0.28], "round": true},
+      {"name": "8", "at": [-2.45, 1.75], "size": [0.7, 0.28], "round": true},
+      {"name": "9", "at": [-1.75, 2.45], "size": [0.28, 0.7], "round": true},
+      {"name": "10", "at": [-1.25, 2.45], "size": [0.28, 0.7], "round": true},
+      {"name": "11", "at": [-0.75, 2.45], "size": [0.28, 0.7], "round": true},
+      {"name": "12", "at": [-0.25, 2.45], "size": [0.28, 0.7], "round": true},
+      {"name": "13", "at": [0.25, 2.45], "size": [0.28, 0.7], "round": true},
+      {"name": "14", "at": [0.75, 2.45], "size": [0.28, 0.7], "round": true},
+      {"name": "15", "at": [1.25, 2.45], "size": [0.28, 0.7], "round": true},
+      {"name": "16", "at": [1.75, 2.45], "size": [0.28, 0.7], "round": true},
+      {"name": "17", "at": [2.45, 1.75], "size": [0.7, 0.28], "round": true},
+      {"name": "18", "at": [2.45, 1.25], "size": [0.7, 0.28], "round": true},
+      {"name": "19", "at": [2.45, 0.75], "size": [0.7, 0.28], "round": true},
+      {"name": "20", "at": [2.45, 0.25], "size": [0.7, 0.28], "round": true},
+      {"name": "21", "at": [2.45, -0.25], "size": [0.7, 0.28], "round": true},
+      {"name": "22", "at": [2.45, -0.75], "size": [0.7, 0.28], "round": true},
+      {"name": "23", "at": [2.45, -1.25], "size": [0.7, 0.28], "round": true},
+      {"name": "24", "at": [2.45, -1.75], "size": [0.7, 0.28], "round": true},
+      {"name": "25", "at": [1.75, -2.45], "size": [0.28, 0.7], "round": true},
+      {"name": "26", "at": [1.25, -2.45], "size": [0.28, 0.7], "round": true},
+      {"name": "27", "at": [0.75, -2.45], "size": [0.28, 0.7], "round": true},
+      {"name": "28", "at": [0.25, -2.45], "size": [0.28, 0.7], "round": true},
+      {"name": "29", "at": [-0.25, -2.45], "size": [0.28, 0.7], "round": true},
+      {"name": "30", "at": [-0.75, -2.45], "size": [0.28, 0.7], "round": true},
+      {"name": "31", "at": [-1.25, -2.45], "size": [0.28, 0.7], "round": true},
+      {"name": "32", "at": [-1.75, -2.45], "size": [0.28, 0.7], "round": true},
+      {"name": "33", "at": [0.0, 0.0], "size": [3.254, 3.254]}
+    ]},
+    "HEAD15-NOSS": {"body": "PIN_HEADER_BELOW", "size": [38.1, 2.54, 2.54], "pads": [
+      {"name": "1", "at": [-17.78, 0.0], "size": [1.778, 1.778], "drill": 0.9144},
+      {"name": "2", "at": [-15.24, 0.0], "size": [1.778, 1.778], "drill": 0.9144, "round": true},
+      {"name": "3", "at": [-12.7, 0.0], "size": [1.778, 1.778], "drill": 0.9144, "round": true},
+      {"name": "4", "at": [-10.16, 0.0], "size": [1.778, 1.778], "drill": 0.9144, "round": true},
+      {"name": "5", "at": [-7.62, 0.0], "size": [1.778, 1.778], "drill": 0.9144, "round": true},
+      {"name": "6", "at": [-5.08, 0.0], "size": [1.778, 1.778], "drill": 0.9144, "round": true},
+      {"name": "7", "at": [-2.54, 0.0], "size": [1.778, 1.778], "drill": 0.9144, "round": true},
+      {"name": "8", "at": [0.0, 0.0], "size": [1.778, 1.778], "drill": 0.9144, "round": true},
+      {"name": "9", "at": [2.54, 0.0], "size": [1.778, 1.778], "drill": 0.9144, "round": true},
+      {"name": "10", "at": [5.08, 0.0], "size": [1.778, 1.778], "drill": 0.9144, "round": true},
+      {"name": "11", "at": [7.62, 0.0], "size": [1.778, 1.778], "drill": 0.9144, "round": true},
+      {"name": "12", "at": [10.16, 0.0], "size": [1.778, 1.778], "drill": 0.9144, "round": true},
+      {"name": "13", "at": [12.7, 0.0], "size": [1.778, 1.778], "drill": 0.9144, "round": true},
+      {"name": "14", "at": [15.24, 0.0], "size": [1.778, 1.778], "drill": 0.9144, "round": true},
+      {"name": "15", "at": [17.78, 0.0], "size": [1.778, 1.778], "drill": 0.9144, "round": true}
+    ]},
+    "USB-MINI-B_2": {"body": "USB_MINI_B", "size": [7.7, 9.2, 3.9], "turn": 180, "off": [0.0, -1.316], "pads": [
+      {"name": "1", "at": [-1.601, 2.974], "size": [0.508, 2.54]},
+      {"name": "2", "at": [-0.8, 2.974], "size": [0.508, 2.54]},
+      {"name": "3", "at": [0.0, 2.974], "size": [0.508, 2.54]},
+      {"name": "4", "at": [0.799, 2.974], "size": [0.508, 2.54]},
+      {"name": "5", "at": [1.6, 2.974], "size": [0.508, 2.54]},
+      {"name": "6", "at": [-4.317, -2.974], "size": [2.286, 1.778]},
+      {"name": "7", "at": [-4.317, 2.614], "size": [2.286, 1.778]},
+      {"name": "8", "at": [4.317, 2.614], "size": [2.286, 1.778]},
+      {"name": "9", "at": [4.317, -2.974], "size": [2.286, 1.778]}
+    ]},
+    "2X03": {"body": "PIN_HEADER", "size": [7.62, 5.08, 2.54], "pads": [
+      {"name": "1", "at": [-2.54, 1.27], "size": [1.626, 1.626], "drill": 1.016, "round": true},
+      {"name": "2", "at": [-2.54, -1.27], "size": [1.626, 1.626], "drill": 1.016, "round": true},
+      {"name": "3", "at": [0.0, 1.27], "size": [1.626, 1.626], "drill": 1.016, "round": true},
+      {"name": "4", "at": [0.0, -1.27], "size": [1.626, 1.626], "drill": 1.016, "round": true},
+      {"name": "5", "at": [2.54, 1.27], "size": [1.626, 1.626], "drill": 1.016, "round": true},
+      {"name": "6", "at": [2.54, -1.27], "size": [1.626, 1.626], "drill": 1.016, "round": true}
+    ]},
+    "CHIPLED_0805": {"body": "CHIP_LED", "size": [2.0, 1.25, 0.8], "turn": 270, "pads": [
+      {"name": "A", "at": [0.0, 1.05], "size": [1.2, 1.2]},
+      {"name": "C", "at": [0.0, -1.05], "size": [1.2, 1.2]}
+    ]},
+    "CAY16": {"body": "RESISTOR_ARRAY", "size": [3.2, 1.6, 0.6], "pads": [
+      {"name": "1", "at": [-1.2, 0.675], "size": [0.5, 0.65]},
+      {"name": "2", "at": [-0.4, 0.675], "size": [0.5, 0.65]},
+      {"name": "3", "at": [0.4, 0.675], "size": [0.5, 0.65]},
+      {"name": "4", "at": [1.2, 0.675], "size": [0.5, 0.65]},
+      {"name": "5", "at": [1.2, -0.675], "size": [0.5, 0.65]},
+      {"name": "6", "at": [0.4, -0.675], "size": [0.5, 0.65]},
+      {"name": "7", "at": [-0.4, -0.675], "size": [0.5, 0.65]},
+      {"name": "8", "at": [-1.2, -0.675], "size": [0.5, 0.65]}
+    ]},
+    "SMD_157SW": {"body": "BUTTON_SMALL", "size": [3.5, 2.6, 1.6], "pads": [
+      {"name": "1", "at": [-2.0, 0.0], "size": [1.016, 1.981]},
+      {"name": "2", "at": [2.0, 0.0], "size": [1.016, 1.981]}
+    ]},
+    "RESONATOR": {"body": "RESONATOR", "size": [3.2, 1.3, 0.9], "pads": [
+      {"name": "1", "at": [-1.0, 0.0], "size": [0.7, 2.0]},
+      {"name": "2", "at": [0.0, 0.0], "size": [0.7, 2.0]},
+      {"name": "3", "at": [1.0, 0.0], "size": [0.7, 2.0]}
+    ]},
+    "TP-1.00MM": {"body": "TEST_PAD", "size": [0.0, 0.0, 0.0], "pads": [
+      {"name": "X", "at": [0.0, 0.0], "size": [1.0, 1.0], "round": true}
+    ]},
+    "FD-1-1.5": {"body": "FIDUCIAL", "size": [0.0, 0.0, 0.0], "pads": [
+      {"name": "P$1", "at": [0.0, 0.0], "size": [1.016, 1.016], "round": true}
+    ]}
+  },
+  "parts": [
+    {"ref": "C1", "footprint": "C0603-ROUND", "value": "100 nF", "at": [8.864, 14.757], "below": true, "nets": ["AREF", "COM"]},
+    {"ref": "C2", "footprint": "TAN-A", "value": "4.7 µF", "at": [4.369, 8.763], "turn": 90.0, "below": true, "nets": ["VUSB", "COM"], "marks": ["475"]},
+    {"ref": "C3", "footprint": "C0603-ROUND", "value": "1 µF", "at": [21.692, 11.659], "turn": 180.0, "below": true, "nets": ["+5V", "COM"]},
+    {"ref": "C4", "footprint": "C0603-ROUND", "value": "100 nF", "at": [18.644, 11.735], "below": true, "nets": ["RESET", "N$4"]},
+    {"ref": "C5", "footprint": "TAN-A", "value": "4.7 µF", "at": [34.747, 6.629], "turn": 180.0, "below": true, "nets": ["+5V", "COM"], "marks": ["475"]},
+    {"ref": "C6", "footprint": "C0603-ROUND", "value": "100 nF", "at": [6.401, 8.763], "turn": 270.0, "below": true, "nets": ["COM", "3V3"]},
+    {"ref": "C7", "footprint": "C0603-ROUND", "value": "1 µF", "at": [31.471, 8.509], "below": true, "nets": ["+5V", "COM"]},
+    {"ref": "C8", "footprint": "C0603-ROUND", "value": "1 µF", "at": [30.404, 14.224], "below": true, "nets": ["+5V", "COM"]},
+    {"ref": "C9", "footprint": "C0603-ROUND", "value": "100 nF", "at": [33.122, 3.937], "turn": 180.0, "below": true, "nets": ["VUSB", "COM"]},
+    {"ref": "D1", "footprint": "DO220AAL", "value": "SS1P3L", "at": [30.404, 4.986], "turn": 90.0, "below": true, "nets": ["+5V", "VUSB"], "marks": ["1P3"]},
+    {"ref": "F1", "footprint": "0603-1608X90N", "value": "MFFSMF050", "at": [3.912, 13.284], "turn": 180.0, "below": true, "nets": ["VUSB", "N$26"], "onboard": "usb-fuse"},
+    {"ref": "IC1", "footprint": "SSOP28", "value": "FT232RL", "at": [12.209, 8.915], "below": true, "nets": ["RX", "N$4", null, "+5V", "TX", null, "COM", null, null, null, null, null, null, null, "N$5", "N$6", "3V3", "COM", null, "+5V", "COM", "N$9", "N$8", null, "COM", "COM", null, null], "marks": ["FT232RL"], "onboard": "usb-chip"},
+    {"ref": "IC2", "footprint": "LINEAR_SOT223", "value": "LM1117IMPX-5.0", "at": [34.976, 11.303], "turn": 270.0, "below": true, "nets": ["COM", "+5V", "VIN", "+5V"], "marks": ["1117", "5.0 V"], "onboard": "regulator-5v"},
+    {"ref": "IC3", "footprint": "VQFN32", "value": "328P-MUR", "at": [17.323, 8.941], "turn": 135.0, "nets": ["D3", "D4", "COM", "+5V", "COM", "+5V", "N$2", "N$1", "D5", "D6", "D7", "D8", "D9", "D10", "D11/MOSI", "D12/MISO", "D13/SCK", "+5V", "A6", "AREF", "COM", "A7", "A0", "A1", "A2", "A3", "A4", "A5", "RESET", "D0/RX", "D1/TX", "D2", "COM"], "marks": ["MEGA328P", "-MU"], "onboard": "mcu"},
+    {"ref": "J1", "footprint": "HEAD15-NOSS", "value": "XXXX_STRIPNANO", "at": [23.419, 1.27], "turn": 180.0, "nets": ["D1/TX", "D0/RX", "RESET", "COM", "D2", "D3", "D4", "D5", "D6", "D7", "D8", "D9", "D10", "D11/MOSI", "D12/MISO"]},
+    {"ref": "J2", "footprint": "HEAD15-NOSS", "value": "XXXX_STRIPNANO", "at": [23.419, 16.51], "turn": 180.0, "nets": ["VIN", "COM", "RESET", "+5V", "A7", "A6", "A5", "A4", "A3", "A2", "A1", "A0", "AREF", "3V3", "D13/SCK"]},
+    {"ref": "J3", "footprint": "USB-MINI-B_2", "at": [5.916, 8.89], "turn": 270.0, "nets": ["COM", null, "N$5", "N$6", "N$26", "COM", "COM", "COM", "COM"], "onboard": "usb-mini-b"},
+    {"ref": "J4", "footprint": "2X03", "at": [42.367, 8.89], "turn": 270.0, "nets": ["D12/MISO", "+5V", "D13/SCK", "D11/MOSI", "RESET", "COM"], "onboard": "icsp"},
+    {"ref": "L", "footprint": "CHIPLED_0805", "value": "Yellow", "at": [30.785, 13.462], "turn": 90.0, "nets": ["N$7", "COM"], "onboard": "led-l"},
+    {"ref": "PWR", "footprint": "CHIPLED_0805", "value": "Green", "at": [30.785, 10.414], "turn": 90.0, "nets": ["N$3", "COM"], "onboard": "led-on"},
+    {"ref": "RP1", "footprint": "CAY16", "value": "1 kΩ", "at": [25.451, 11.989], "turn": 270.0, "below": true, "nets": ["D0/RX", "D1/TX", "N$3", "RESET", "+5V", "+5V", "TX", "RX"], "marks": ["102"]},
+    {"ref": "RP2", "footprint": "CAY16", "value": "1 kΩ", "at": [25.451, 5.588], "turn": 90.0, "below": true, "nets": ["D13/SCK", "N$8", "COM", "N$9", "N$11", "COM", "N$29", "N$7"], "marks": ["102"]},
+    {"ref": "RX", "footprint": "CHIPLED_0805", "value": "Red", "at": [30.785, 7.366], "turn": 270.0, "nets": ["+5V", "N$29"], "onboard": "led-rx"},
+    {"ref": "SW1", "footprint": "SMD_157SW", "value": "RESET", "at": [26.34, 8.858], "turn": 90.0, "nets": ["COM", "RESET"], "onboard": "reset-button"},
+    {"ref": "TX", "footprint": "CHIPLED_0805", "value": "Green", "at": [30.785, 4.318], "turn": 270.0, "nets": ["+5V", "N$11"], "onboard": "led-tx"},
+    {"ref": "Y1", "footprint": "RESONATOR", "value": "16MHz", "at": [22.682, 4.574], "turn": 45.0, "nets": ["N$2", "COM", "N$1"], "onboard": "resonator"},
+    {"ref": "D+", "footprint": "TP-1.00MM", "at": [3.607, 5.969], "below": true, "nets": ["N$5"]},
+    {"ref": "D-", "footprint": "TP-1.00MM", "at": [3.607, 3.429], "below": true, "nets": ["N$6"]},
+    {"ref": "U$4", "footprint": "FD-1-1.5", "at": [39.345, 13.665], "turn": 90.0, "nets": [null]},
+    {"ref": "U$5", "footprint": "FD-1-1.5", "at": [43.714, 3.175], "nets": [null]},
+    {"ref": "U$53", "footprint": "FD-1-1.5", "at": [43.409, 13.919], "turn": 90.0, "below": true, "nets": [null]},
+    {"ref": "U$54", "footprint": "FD-1-1.5", "at": [43.714, 3.175], "turn": 90.0, "below": true, "nets": [null]}
+  ],
+  "sources": [
+    {"source": "arduino-nano-design-files", "file": "NanoV3.3.brd", "note": "every part's place, value, pads and nets, the outline and the holes"}
+  ]
+}
